@@ -1,2 +1,6 @@
 // electron/index.ts
-import './main';
+
+// Usamos 'require' aqui para carregar o módulo principal (main.js)
+// porque ele foi compilado para o formato CommonJS, e o Electron o executa assim.
+
+require('./main.js');

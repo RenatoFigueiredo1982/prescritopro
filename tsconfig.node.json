@@ -10,13 +10,18 @@
     "forceConsistentCasingInFileNames": true,
     "allowSyntheticDefaultImports": true,
     "isolatedModules": true,
-    "outDir": "dist-electron",
+    "outDir": ".",
+    "rootDir": ".", 
     "noImplicitAny": false,
     "types": [
       "node"
     ]
   },
   "include": [
-    "electron/**/*.ts"
+    "./electron/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules", 
+    "dist"
   ]
 }
